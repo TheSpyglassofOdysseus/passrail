@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "passrail"
+version = "0.1.0"
+description = "Durable local coordination for AI workers and scheduled automation"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/TheSpyglassofOdysseus/passrail"
+Repository = "https://github.com/TheSpyglassofOdysseus/passrail"
+Issues = "https://github.com/TheSpyglassofOdysseus/passrail/issues"
+
+[project.scripts]
+passrail = "passrail.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

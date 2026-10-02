@@ -1,0 +1,11 @@
+{
+  "project": "demo",
+  "message_key": "review:123:v1",
+  "kind": "REVIEW_REQUESTED",
+  "role": "reviewer",
+  "priority": 10,
+  "risk_class": "SAFE_RETRY",
+  "authority_ref": "project-record:123",
+  "authority_version": "v1",
+  "payload": {"record_id": 123}
+}

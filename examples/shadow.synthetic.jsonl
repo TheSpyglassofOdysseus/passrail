@@ -1,0 +1,3 @@
+{"event_id":"synthetic:artifact-snapshot:1","type":"ARTIFACT_SNAPSHOT_RECORDED","role":"observer","authority_ref":"fixture:canonical:event:synthetic:artifact-snapshot:1","authority_version":"fixture:1"}
+{"event_id":"synthetic:review:1","type":"REVIEW_REQUESTED","role":"reviewer","authority_ref":"fixture:canonical:event:synthetic:review:1","authority_version":"fixture:2"}
+{"event_id":"synthetic:blocked:1","type":"EXECUTION_BLOCKED","role":"operator","authority_ref":"fixture:canonical:event:synthetic:blocked:1","authority_version":"fixture:3"}

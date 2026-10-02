@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible Passrail problem
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include live claim capabilities, database contents, project secrets, or exploit details.
+        Security vulnerabilities belong in the process described by SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Passrail version / commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and filesystem type when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal sanitized reproduction
+    validations:
+      required: true
