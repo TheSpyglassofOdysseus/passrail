@@ -40,3 +40,7 @@ Code rollback and data rollback are separate.
 The release installer keeps exact immutable code releases. If a future schema-changing release exists, only run an older release against a database schema it explicitly supports.
 
 Preserve a verified DB backup before allowing a new release to open or migrate production data.
+
+## Share your experience
+
+Did the recovery guidance help? What failure or recovery scenario needs a clearer explanation? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/passrail/discussions/1). Please omit credentials, private data and sensitive infrastructure details.

@@ -56,3 +56,7 @@ sudo -u worker env PASSRAIL_DB=/var/lib/passrail/passrail.sqlite3 \
 5. run health/tests against the intended DB before resuming workers.
 
 The prior immutable release remains under `/opt/passrail/releases/`.
+
+## Share your experience
+
+Did installation and the health check work for your environment? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/passrail/discussions/1). Please omit credentials, private data and sensitive infrastructure details.
