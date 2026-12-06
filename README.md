@@ -2,6 +2,10 @@
 
 **Durable coordination for AI workers and scheduled automation.**
 
+## Share your experience
+
+**[Tell us what you are building](https://github.com/TheSpyglassofOdysseus/passrail/discussions/1)** — questions, criticism, screenshots and unexpected uses are welcome. You do not need to contribute code. [Browse all discussions](https://github.com/TheSpyglassofOdysseus/passrail/discussions) or [report a bug](https://github.com/TheSpyglassofOdysseus/passrail/issues/new/choose). Please omit credentials, private data and sensitive infrastructure details.
+
 Passrail is a small local queue/state rail built from Python's standard library and SQLite. It gives scheduled workers a safe way to publish work, claim it, record outcomes, retry only when allowed, and stop when an execution outcome is ambiguous.
 
 Passrail **coordinates work; your project remains authoritative**.
