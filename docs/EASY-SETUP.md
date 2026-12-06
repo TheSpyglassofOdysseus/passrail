@@ -86,3 +86,7 @@ Passrail has no daemon to stop.
 To remove only the installed code, remove the user-local release directory and launcher. Keep the database if you may need the coordination/evidence history.
 
 Do not casually delete a rail containing unresolved `UNKNOWN_OUTCOME` or `BLOCKED` items.
+
+## Share your experience
+
+Did your first work item complete? What are you automating, and where did setup get difficult? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/passrail/discussions/1). Please omit credentials, private data and sensitive infrastructure details.

@@ -62,3 +62,7 @@ Start by proving both components independently. Add direct durable execution onl
 Passrail exposes the grant-minting library operation. Bridger contains the corresponding direct execution/verification implementation.
 
 Treat their public architecture/security docs as the source of truth for the exact release pair you deploy.
+
+## Share your experience
+
+What worker handoff or scheduled workflow are you coordinating? What recovery behavior would help? [Leave a comment in Discussions](https://github.com/TheSpyglassofOdysseus/passrail/discussions/1). Please omit credentials, private data and sensitive infrastructure details.
